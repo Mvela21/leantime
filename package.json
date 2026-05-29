@@ -55,7 +55,7 @@
     "fullcalendar": "^6.1.11",
     "gridstack": "^12.1.1",
     "htmx.org": "^1.9.12",
-    "ical.js": "^1.5.0",
+    "ical.js": "^2.2.1",
     "imagesloaded": "^5.0.0",
     "isotope-layout": "^3.0.6",
     "jquery": "3.7.1",
